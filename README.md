@@ -72,7 +72,8 @@ The workflow produces the following raster datasets:
   - HabitatSuitability_CT_BlackBear
 
 # Resulting Map
-<img width="3300" height="2550" alt="Connecticut Black Bear Habitat Suitability Map" src="https://github.com/user-attachments/assets/732df5e9-6e35-46dc-9e2d-ccf2c19382fc" />
+
+<img width="3300" height="2550" alt="Connecticut Black Bear Habitat Suitability Map" src="https://github.com/user-attachments/assets/3eec1c5a-3a8d-4f97-808d-9367ddf1a767" />
 
 # Skills Demonstrated
 
