@@ -29,6 +29,9 @@ Connecticut State Boundaries: Study Area Extent (Census.gov)
 Primary Roads: Road Distance Analysis (Census.gov - 2026 TIGER/Line Shapefiles:Roads)
 Surface Water Layers: Water Distance Analysis (USGS Hydrography)
 Land Cover Raster: Habitat Suitability Classification (MRLC - Multi Resolution Land Characteristics Consortium)
+Connecticut Black Bear GPS Points:
+
+Oliver RY, Yanco SW, Ellis-Soto D, Jesmer BR, Cohen J, Gao S, Patchett R, Avgar T, Bildstein K, Bakner NW, et al. 2026. Interacting effects of human presence and landscape modification on birds and mammals. Science. https://doi.org/10.1126/science.adq3396
 
 # Software
 
@@ -69,7 +72,7 @@ The workflow produces the following raster datasets:
   - HabitatSuitability_CT_BlackBear
 
 # Resulting Map
-
+<img width="3300" height="2550" alt="Connecticut Black Bear Habitat Suitability Map" src="https://github.com/user-attachments/assets/732df5e9-6e35-46dc-9e2d-ccf2c19382fc" />
 
 # Skills Demonstrated
 
