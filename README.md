@@ -86,4 +86,9 @@ The workflow produces the following raster datasets:
   - GIS workflow automation
   - Habitat suitability modeling
 
+# Author
+Adrie Hippard
 
+M.S. Geography & Environmental Sustainability (Geospatial Technologies) 
+
+University of Oklahoma
